@@ -1,6 +1,30 @@
 [
  {
   "agent": "oracle",
+  "task": "sqlite__sqlite.839433d",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "oracle",
+  "task": "duckdb__duckdb.bdb65ec",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "oracle",
+  "task": "skeema__skeema.6a76243",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "oracle",
+  "task": "abishekvashok__cmatrix.5c082c6",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "oracle",
   "task": "jesseduffield__lazygit.1d0db51",
   "start": 95,
   "end": 100

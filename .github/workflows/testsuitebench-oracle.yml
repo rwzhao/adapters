@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   setup:
@@ -51,9 +52,18 @@ jobs:
         run: >
           uv run testsuitebench --output-dir "$RUNNER_TEMP/ds" --task-ids "${{ matrix.task }}"
           --cpus 2 --memory-mb 8192 --verifier-timeout-sec 20400
+      # Slices with ref_run load the reference trials saved by that run's
+      # reference-only job for the task (slice [0:0]) instead of rerunning them.
+      - name: Fetch shared reference trials
+        if: matrix.ref_run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download "${{ matrix.ref_run }}" -R "$GITHUB_REPOSITORY" -n "tsb-oracle-${{ matrix.task }}-0-0" -D "$RUNNER_TEMP/ref"
       - name: Select mutant slice
         if: matrix.agent == 'oracle'
-        run: python3 ci/testsuitebench/shard.py "$RUNNER_TEMP/ds" "${{ matrix.start }}" "${{ matrix.end }}"
+        run: >
+          python3 ci/testsuitebench/shard.py "$RUNNER_TEMP/ds" "${{ matrix.start }}" "${{ matrix.end }}"
+          "${{ matrix.ref_run && format('{0}/ref/verifier/reference_trials.json', runner.temp) || '' }}"
       - name: Run Harbor
         run: harbor run -p "$RUNNER_TEMP/ds" -a "${{ matrix.agent }}" -o "$RUNNER_TEMP/jobs" -n 1 --quiet
       - name: Collect results
