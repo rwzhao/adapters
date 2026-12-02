@@ -1,5 +1,986 @@
 [
-  {"agent": "oracle", "task": "abishekvashok__cmatrix.5c082c6", "shard": 1, "nshards": 1},
-  {"agent": "oracle", "task": "sqlite__sqlite.839433d", "shard": 1, "nshards": 4},
-  {"agent": "nop", "task": "abishekvashok__cmatrix.5c082c6", "shard": 1, "nshards": 1}
+{
+"agent": "oracle",
+"task": "gromacs__gromacs.665ea4c",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "mgechev__revive.201451e",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "bellard__quickjs.d7ae12a",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "sqlite__sqlite.839433d",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "rochacbruno__marmite.7d4bc2d",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "arq5x__bedtools2.dd57059",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "jesseduffield__lazygit.1d0db51",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "crowdagger__crowbook.ea214d7",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "rvben__rumdl.2d75c4d",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "rust-lang__mdbook.37273ba",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "ip7z__7zip.839151e",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "noborus__ov.b96c2ba",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "dandavison__delta.acd758f",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "burntsushi__ripgrep.3b7fd44",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "boyter__scc.515f91c",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "robertdavidgraham__masscan.b99d433",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "parcel-bundler__lightningcss.aa2ed1e",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "tree-sitter__tree-sitter.5e23cca",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "facebook__zstd.1168da0",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "sigoden__argc.04a08f1",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "noborus__trdsql.d8c5ff6",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "mikefarah__yq.602586d",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "hairyhenderson__gomplate.05eb3aa",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "esubaalew__run.0fb9dec",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "typst__typst.88356d0",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "lua__lua.c6b4848",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "gabotechs__dep-tree.60a95a2",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "chirlu__sox.42b3557",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "yoav-lavi__melody.f4af9b4",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "nuta__nsh.bdd0702",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "stacked-git__stgit.430027d",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "hush-shell__hush.560c33a",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "alexpovel__srgn.89f943b",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "junegunn__fzf.b56d614",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "antonmedv__fx.86d0d34",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "ariga__atlas.6d81150",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "sharkdp__fd.40d8eb3",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "isona__dirble.e2dea9f",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "multiprocessio__dsq.c3ae0ba",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "skeema__skeema.6a76243",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "y2z__monolith.8702e66",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "svenstaro__genact.16f96e3",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "sharkdp__pastel.b60e899",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "o2sh__onefetch.e5958ce",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "trasta298__keifu.3331426",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "jonas__tig.8334123",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "luajit__luajit.a553b3d",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "sibprogrammer__xq.b89f681",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "stranger6667__jsonschema.d52e881",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "johanneskaufmann__html-to-markdown.3006818",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "cmatsuoka__figlet.202a0a8",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "filosottile__age.706dfc1",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "peco__peco.4e58dad",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "burntsushi__xsv.f430466",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "ksxgithub__parallel-disk-usage.96978ed",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "kaushiksrini__parqeye.8072121",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "unhappychoice__gittype.34b72d0",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "stathissideris__ditaa.f2286c4",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "madler__pigz.fe4894f",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "lymphatus__caesium-clt.a529b2e",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "jhspetersson__fselect.c3559ca",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "ivanceras__svgbob.6d00ad9",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "dalance__amber.69a0f52",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "cheat__cheat.b8098dc",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "rhysd__kiro-editor.4157485",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "ismaelgv__rnr.fc0733b",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "facebookresearch__fasttext.1142dc4",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "segmentio__chamber.5f93f5f",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "sclevine__yj.8016400",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "rbakbashev__elfcat.52f8cc7",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "incu6us__goimports-reviser.81bd549",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "hooklift__gowsdl.2a06cec",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "go-critic__go-critic.9aea378",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "foriequal0__git-trim.07c2f50",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "canop__rhit.ae90bcb",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "byron__dua-cli.8570c15",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "bootandy__dust.62bf1e1",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "antonmedv__walk.bf802ef",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "pemistahl__grex.fa3e8ed",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "nukesor__pueue.8b9d6fe",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "kyoheiu__felix.95df390",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "riquito__tuc.16fb471",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "direnv__direnv.02040c7",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "ast-grep__ast-grep.dde0fe0",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "mfridman__tparse.2416b4b",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "dundee__gdu.ede21d2",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "blacknon__hwatch.edfcb62",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "lh3__seqtk.94e7070",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "yaa110__nomino.f892499",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "shashwatah__jot.a92aad8",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "sharkdp__hyperfine.327d5f4",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "sayanarijit__xplr.1751065",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "orf__gping.26eb5b9",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "miserlou__loop.209927c",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "codesnap-rs__codesnap.f81e4f3",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "brocode__fblog.3b54330",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "yassinebridi__serpl.c48a9d7",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "lfos__calcurse.49180d5",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "chmln__sd.87d1ba5",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "xampprocky__tokei.505d648",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "cweill__gotests.2a672c5",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "wfxr__csview.8ac4de0",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "mgdm__htmlq.6e31bc8",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "drew-alleman__datasurgeon.d257cee",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "bensadeh__tailspin.6278437",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "arthursonzogni__json-tui.17a22b6",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "guumaster__hostctl.d6d9699",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "tomarrell__wrapcheck.c058da1",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "thezoraiz__ascii-image-converter.d05a757",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "svenstaro__miniserve.8449e8b",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "sstadick__hck.b66c751",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "quinn-rs__quinn.bb359cc",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "pls-rs__pls.4e1ae50",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "nikolassv__bartib.6b9b5ce",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "kisielk__errcheck.dacab89",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "jrnxf__thokr.09375ef",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "eudoxia0__hashcards.48aa136",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "clog-tool__clog-cli.7066cba",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "astro__deadnix.d590041",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "altdesktop__i3-style.f93821b",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "alecthomas__chroma.8d04def",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "agourlay__zip-password-finder.704700d",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "rs__jplot.2a54bcc",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "konradsz__igrep.aa75630",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "cslarsen__jp2a.61d205f",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "wfxr__code-minimap.0ddeea5",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "rs__curlie.5dfcbb1",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "cordx56__rustowl.655bc5c",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "wgunderwood__tex-fmt.3f1aef6",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "sharkdp__hexyl.2e26437",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "raviqqe__muffet.a882908",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "mookid__diffr.2152742",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "htop-dev__htop.523600b",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "eliukblau__pixterm.1a93fd5",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "tomnomnom__gron.88a6234",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "sitkevij__hex.61ae69b",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "sirwart__ripsecrets.34c9e03",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "simeg__eureka.df3796c",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "rcoh__angle-grinder.9c2fc88",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "oppiliappan__eva.41ae245",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "nachoparker__dutree.44e877d",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "mibk__dupl.1bf052b",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "eradman__entr.8e2e8b4",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "ducaale__xh.4a6e44f",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "chmln__handlr.90e78ba",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "ecumene__rust-sloth.051c559",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "jarun__nnn.cb2c535",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "halitechallenge__halite.822cfb6",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "naggie__dstask.ff57396",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "wintermute-cell__ngrrram.8ea13c3",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "blake3-team__blake3.15e83a5",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "psampaz__go-mod-outdated.bb79367",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "anordal__shellharden.6a6ffd4",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "universal-ctags__ctags.243595e",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "doxygen__doxygen.966d98e",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "canop__broot.d6c798e",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "rust-ethereum__ethabi.b1710ad",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "git-bahn__git-graph.87b4473",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "elkowar__pipr.fae0b17",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "duckdb__duckdb.bdb65ec",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "ajeetdsouza__zoxide.67ca1bc",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "ys-l__flamelens.0b4dc33",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "pier-cli__pier.5e1bde9",
+"start": 0,
+"end": 1
+},
+{
+"agent": "oracle",
+"task": "ekzhang__bore.8e059cd",
+"start": 0,
+"end": 1
+}
 ]

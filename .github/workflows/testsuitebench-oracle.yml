@@ -1,7 +1,7 @@
 name: TestSuiteBench oracle
 
 # Fork-only workflow: runs the Harbor oracle (and a nop control) on TestSuiteBench
-# tasks, one task or mutant shard per job. The job list is ci/testsuitebench/matrix.json.
+# tasks, one task or slice of a task's mutants per job. The job list is ci/testsuitebench/matrix.json.
 on:
   push:
     branches: [tsb-oracle-ci]
@@ -32,7 +32,7 @@ jobs:
       max-parallel: 20
       matrix:
         include: ${{ fromJson(needs.setup.outputs.matrix) }}
-    name: ${{ matrix.agent }} ${{ matrix.task }} ${{ matrix.shard }}/${{ matrix.nshards }}
+    name: ${{ matrix.agent }} ${{ matrix.task }} [${{ matrix.start }}:${{ matrix.end }}]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -51,18 +51,18 @@ jobs:
         run: >
           uv run testsuitebench --output-dir "$RUNNER_TEMP/ds" --task-ids "${{ matrix.task }}"
           --cpus 2 --memory-mb 8192 --verifier-timeout-sec 20400
-      - name: Shard mutants
-        if: matrix.nshards > 1
-        run: python3 ci/testsuitebench/shard.py "$RUNNER_TEMP/ds" "${{ matrix.shard }}" "${{ matrix.nshards }}"
+      - name: Select mutant slice
+        if: matrix.agent == 'oracle'
+        run: python3 ci/testsuitebench/shard.py "$RUNNER_TEMP/ds" "${{ matrix.start }}" "${{ matrix.end }}"
       - name: Run Harbor
         run: harbor run -p "$RUNNER_TEMP/ds" -a "${{ matrix.agent }}" -o "$RUNNER_TEMP/jobs" -n 1 --quiet
       - name: Collect results
         if: always()
-        run: python3 ci/testsuitebench/collect.py "$RUNNER_TEMP/jobs" out "${{ matrix.agent }}" "${{ matrix.task }}" "${{ matrix.shard }}" "${{ matrix.nshards }}"
+        run: python3 ci/testsuitebench/collect.py "$RUNNER_TEMP/jobs" out "${{ matrix.agent }}" "${{ matrix.task }}" "${{ matrix.start }}" "${{ matrix.end }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: tsb-${{ matrix.agent }}-${{ matrix.task }}-${{ matrix.shard }}of${{ matrix.nshards }}
+          name: tsb-${{ matrix.agent }}-${{ matrix.task }}-${{ matrix.start }}-${{ matrix.end }}
           path: out/
           retention-days: 90
 
@@ -78,7 +78,7 @@ jobs:
         with:
           pattern: tsb-*
           path: results
-      - run: python3 ci/testsuitebench/summarize.py results ci/testsuitebench/matrix.json >> "$GITHUB_STEP_SUMMARY"
+      - run: python3 ci/testsuitebench/summarize.py results >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:
           name: summary

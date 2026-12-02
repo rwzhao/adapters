@@ -1,14 +1,15 @@
 """Copy one job's verifier outputs into out/ and write result.json for the summary."""
 
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
 
-jobs, out, agent, task, shard, nshards = Path(sys.argv[1]), Path(sys.argv[2]), *sys.argv[3:7]
+jobs, out, agent, task, start, end = Path(sys.argv[1]), Path(sys.argv[2]), *sys.argv[3:7]
 out.mkdir(parents=True, exist_ok=True)
-result = {"agent": agent, "task": task, "shard": int(shard), "nshards": int(nshards),
-          "reward": None, "details": None, "harbor_exception": None}
+result = {"agent": agent, "task": task, "start": start, "end": end,
+          "reward": None, "details": None, "harbor_exception": None, "run_seconds": []}
 trials = sorted(p for p in jobs.glob("*/*") if p.is_dir()) if jobs.is_dir() else []
 for trial in trials:
     for name in ("verifier",):
@@ -25,6 +26,9 @@ eval_json = out / "verifier" / "testsuitebench_eval.json"
 if eval_json.is_file():
     d = json.loads(eval_json.read_text())
     result["details"] = {k: v for k, v in d.items() if not isinstance(v, (list, dict))}
+stdout = out / "verifier" / "test-stdout.txt"
+if stdout.is_file():
+    result["run_seconds"] = [float(x) for x in re.findall(r"passed \(([\d.]+)s\)", stdout.read_text())]
 if (out / "exception.txt").is_file():
     result["harbor_exception"] = (out / "exception.txt").read_text()[-2000:]
 (out / "ci_result.json").write_text(json.dumps(result, indent=2) + "\n")
