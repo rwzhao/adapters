@@ -64,8 +64,14 @@ jobs:
         run: >
           python3 ci/testsuitebench/shard.py "$RUNNER_TEMP/ds" "${{ matrix.start }}" "${{ matrix.end }}"
           "${{ matrix.ref_run && format('{0}/ref/verifier/reference_trials.json', runner.temp) || '' }}"
+      # Matrix entries with diag: true print resource usage and the verifier's
+      # progress into the job log every 2 minutes, so it survives a runner shutdown.
       - name: Run Harbor
-        run: harbor run -p "$RUNNER_TEMP/ds" -a "${{ matrix.agent }}" -o "$RUNNER_TEMP/jobs" -n 1 --quiet
+        env:
+          DIAG: ${{ matrix.diag && '1' || '' }}
+        run: |
+          if [ -n "$DIAG" ]; then bash ci/testsuitebench/diag.sh "$RUNNER_TEMP/jobs" & fi
+          harbor run -p "$RUNNER_TEMP/ds" -a "${{ matrix.agent }}" -o "$RUNNER_TEMP/jobs" -n 1 --quiet
       - name: Collect results
         if: always()
         run: python3 ci/testsuitebench/collect.py "$RUNNER_TEMP/jobs" out "${{ matrix.agent }}" "${{ matrix.task }}" "${{ matrix.start }}" "${{ matrix.end }}"

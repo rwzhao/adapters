@@ -1,0 +1,6 @@
+[
+ {"agent": "oracle", "task": "facebookresearch__fasttext.1142dc4", "start": 20, "end": 23, "diag": true},
+ {"agent": "oracle", "task": "facebookresearch__fasttext.1142dc4", "start": 23, "end": 26, "diag": true},
+ {"agent": "oracle", "task": "facebookresearch__fasttext.1142dc4", "start": 26, "end": 29, "diag": true},
+ {"agent": "oracle", "task": "facebookresearch__fasttext.1142dc4", "start": 69, "end": 70, "diag": true}
+]
