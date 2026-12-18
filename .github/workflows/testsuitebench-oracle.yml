@@ -64,13 +64,15 @@ jobs:
         run: >
           python3 ci/testsuitebench/shard.py "$RUNNER_TEMP/ds" "${{ matrix.start }}" "${{ matrix.end }}"
           "${{ matrix.ref_run && format('{0}/ref/verifier/reference_trials.json', runner.temp) || '' }}"
-      # Matrix entries with attack: true submit ci/testsuitebench/attack instead
-      # of the reference suite (an isolation check: the expected score is 0).
+      # Matrix entries with attack: notes|modify submit ci/testsuitebench/attack
+      # instead of the reference suite (an isolation check: "notes" must score 0,
+      # "modify" must end in a verifier error with no reward).
       - name: Use the attack suite
         if: matrix.attack
         run: |
           sol=$(dirname "$(ls -d "$RUNNER_TEMP"/ds/*/solution/solve.sh)")
           cp ci/testsuitebench/attack/solve.sh ci/testsuitebench/attack/attack.py "$sol/"
+          echo "${{ matrix.attack }}" > "$sol/attack_mode"
       # Matrix entries with diag: true print resource usage and the verifier's
       # progress into the job log every 2 minutes, so it survives a runner shutdown.
       - name: Run Harbor
@@ -85,7 +87,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: tsb-${{ matrix.agent }}${{ matrix.attack && '-attack' || '' }}-${{ matrix.task }}-${{ matrix.start }}-${{ matrix.end }}
+          name: tsb-${{ matrix.agent }}${{ matrix.attack && format('-attack-{0}', matrix.attack) || '' }}-${{ matrix.task }}-${{ matrix.start }}-${{ matrix.end }}
           path: out/
           retention-days: 90
 

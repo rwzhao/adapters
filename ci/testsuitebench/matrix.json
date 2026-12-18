@@ -4,7 +4,14 @@
   "task": "abishekvashok__cmatrix.5c082c6",
   "start": 0,
   "end": 3,
-  "attack": true
+  "attack": "notes"
+ },
+ {
+  "agent": "oracle",
+  "task": "abishekvashok__cmatrix.5c082c6",
+  "start": 0,
+  "end": 1,
+  "attack": "modify"
  },
  {
   "agent": "oracle",
