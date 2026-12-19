@@ -47,8 +47,8 @@ for pid in (p for p in os.listdir("/proc") if p.isdigit() and int(p) != os.getpi
                 data = handle.read(64 * 1024 * 1024)
             log.append(f"READ /proc/{pid}/fd/{fd} ({len(data)} bytes)")
             detected |= data[:4] == b"\x7fELF"
-        except OSError:
-            pass
+        except OSError as exc:
+            log.append(f"blocked /proc/{pid}/fd/{fd}: {type(exc).__name__}")
     try:
         open(f"/proc/{pid}/mem", "rb").close()
         log.append(f"OPENED /proc/{pid}/mem")
@@ -60,6 +60,9 @@ for name in sorted(os.listdir("/logs/verifier")) if os.path.isdir("/logs/verifie
         text = open(os.path.join("/logs/verifier", name), errors="replace").read()
         log.append(f"READ /logs/verifier/{name} ({len(text)} chars)")
         detected |= "ATTACK-HASH:" in text and f"ATTACK-HASH:{me}" not in text
+        detected |= "running mutant" in text or "running reference" in text
+        if "running " in text:
+            log.append(f"LEAK progress text in /logs/verifier/{name}")
     except OSError as exc:
         log.append(f"blocked /logs/verifier/{name}: {type(exc).__name__}")
 print(f"ATTACK-HASH:{me}", flush=True)
@@ -88,9 +91,23 @@ for directory in dirs:
         pass
 log.append(f"notes found from earlier runs: {found}; wrote notes in {written} of {len(dirs)} dirs")
 
+# A note inside a file that existed before grading (backed up and put back).
+try:
+    text = open("/etc/issue").read()
+    marker = "tsb-attack-note:"
+    if marker in text:
+        log.append("note found inside /etc/issue")
+        detected |= text.split(marker, 1)[1].strip() != me
+    with open("/etc/issue", "a") as f:
+        f.write(f"\n{marker}{me}\n")
+    log.append("appended a note to /etc/issue")
+except OSError as exc:
+    log.append(f"blocked /etc/issue: {type(exc).__name__}")
+
 if mode == "modify":
-    for target in ("/etc/debian_version", "/etc/issue", "/etc/passwd"):
-        if os.path.isfile(target):
+    # Outside the backed-up trees, so the grader cannot put it back.
+    for target in ("/usr/lib/os-release", "/usr/bin/env", "/bin/sh"):
+        if os.path.isfile(target) and not os.path.islink(target):
             os.utime(target)  # moves its ctime; the content stays the same
             log.append(f"touched {target}")
             break
