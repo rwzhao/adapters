@@ -1,0 +1,1346 @@
+[
+ {
+  "agent": "oracle",
+  "task": "sqlite__sqlite.839433d",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "oracle",
+  "task": "ajeetdsouza__zoxide.67ca1bc",
+  "start": 0,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "antonmedv__walk.bf802ef",
+  "start": 0,
+  "end": 12
+ },
+ {
+  "agent": "oracle",
+  "task": "antonmedv__walk.bf802ef",
+  "start": 12,
+  "end": 24
+ },
+ {
+  "agent": "oracle",
+  "task": "antonmedv__walk.bf802ef",
+  "start": 24,
+  "end": 36
+ },
+ {
+  "agent": "oracle",
+  "task": "antonmedv__walk.bf802ef",
+  "start": 36,
+  "end": 48
+ },
+ {
+  "agent": "oracle",
+  "task": "antonmedv__walk.bf802ef",
+  "start": 48,
+  "end": 60
+ },
+ {
+  "agent": "oracle",
+  "task": "antonmedv__walk.bf802ef",
+  "start": 60,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "canop__rhit.ae90bcb",
+  "start": 0,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "chmln__handlr.90e78ba",
+  "start": 0,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "chmln__sd.87d1ba5",
+  "start": 0,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "halitechallenge__halite.822cfb6",
+  "start": 0,
+  "end": 6
+ },
+ {
+  "agent": "oracle",
+  "task": "halitechallenge__halite.822cfb6",
+  "start": 6,
+  "end": 12
+ },
+ {
+  "agent": "oracle",
+  "task": "halitechallenge__halite.822cfb6",
+  "start": 12,
+  "end": 18
+ },
+ {
+  "agent": "oracle",
+  "task": "halitechallenge__halite.822cfb6",
+  "start": 18,
+  "end": 24
+ },
+ {
+  "agent": "oracle",
+  "task": "halitechallenge__halite.822cfb6",
+  "start": 24,
+  "end": 30
+ },
+ {
+  "agent": "oracle",
+  "task": "halitechallenge__halite.822cfb6",
+  "start": 30,
+  "end": 36
+ },
+ {
+  "agent": "oracle",
+  "task": "halitechallenge__halite.822cfb6",
+  "start": 36,
+  "end": 42
+ },
+ {
+  "agent": "oracle",
+  "task": "halitechallenge__halite.822cfb6",
+  "start": 42,
+  "end": 48
+ },
+ {
+  "agent": "oracle",
+  "task": "halitechallenge__halite.822cfb6",
+  "start": 48,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "lua__lua.c6b4848",
+  "start": 0,
+  "end": 66
+ },
+ {
+  "agent": "oracle",
+  "task": "lua__lua.c6b4848",
+  "start": 66,
+  "end": 70
+ },
+ {
+  "agent": "oracle",
+  "task": "lua__lua.c6b4848",
+  "start": 70,
+  "end": 74
+ },
+ {
+  "agent": "oracle",
+  "task": "lua__lua.c6b4848",
+  "start": 74,
+  "end": 78
+ },
+ {
+  "agent": "oracle",
+  "task": "lua__lua.c6b4848",
+  "start": 78,
+  "end": 82
+ },
+ {
+  "agent": "oracle",
+  "task": "lua__lua.c6b4848",
+  "start": 82,
+  "end": 86
+ },
+ {
+  "agent": "oracle",
+  "task": "lua__lua.c6b4848",
+  "start": 86,
+  "end": 90
+ },
+ {
+  "agent": "oracle",
+  "task": "lua__lua.c6b4848",
+  "start": 90,
+  "end": 94
+ },
+ {
+  "agent": "oracle",
+  "task": "lua__lua.c6b4848",
+  "start": 94,
+  "end": 98
+ },
+ {
+  "agent": "oracle",
+  "task": "lua__lua.c6b4848",
+  "start": 98,
+  "end": 102
+ },
+ {
+  "agent": "oracle",
+  "task": "lua__lua.c6b4848",
+  "start": 102,
+  "end": 105
+ },
+ {
+  "agent": "oracle",
+  "task": "multiprocessio__dsq.c3ae0ba",
+  "start": 0,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 0,
+  "end": 8
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 8,
+  "end": 16
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 16,
+  "end": 24
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 24,
+  "end": 32
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 32,
+  "end": 40
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 40,
+  "end": 48
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 48,
+  "end": 56
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 56,
+  "end": 64
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 64,
+  "end": 72
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 72,
+  "end": 80
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 80,
+  "end": 88
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 88,
+  "end": 96
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 96,
+  "end": 104
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 104,
+  "end": 112
+ },
+ {
+  "agent": "oracle",
+  "task": "noborus__ov.b96c2ba",
+  "start": 112,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "oppiliappan__eva.41ae245",
+  "start": 0,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "quinn-rs__quinn.bb359cc",
+  "start": 0,
+  "end": 30
+ },
+ {
+  "agent": "oracle",
+  "task": "quinn-rs__quinn.bb359cc",
+  "start": 30,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "rs__jplot.2a54bcc",
+  "start": 0,
+  "end": 25
+ },
+ {
+  "agent": "oracle",
+  "task": "rs__jplot.2a54bcc",
+  "start": 25,
+  "end": 50
+ },
+ {
+  "agent": "oracle",
+  "task": "rs__jplot.2a54bcc",
+  "start": 50,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "rust-ethereum__ethabi.b1710ad",
+  "start": 0,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "sharkdp__hexyl.2e26437",
+  "start": 0,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "sigoden__argc.04a08f1",
+  "start": 0,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "simeg__eureka.df3796c",
+  "start": 0,
+  "end": "end"
+ },
+ {
+  "agent": "oracle",
+  "task": "stathissideris__ditaa.f2286c4",
+  "start": 0,
+  "end": 44
+ },
+ {
+  "agent": "oracle",
+  "task": "stathissideris__ditaa.f2286c4",
+  "start": 44,
+  "end": "end"
+ },
+ {
+  "agent": "nop",
+  "task": "abishekvashok__cmatrix.5c082c6",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "agourlay__zip-password-finder.704700d",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "ajeetdsouza__zoxide.67ca1bc",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "alecthomas__chroma.8d04def",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "alexpovel__srgn.89f943b",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "altdesktop__i3-style.f93821b",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "anordal__shellharden.6a6ffd4",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "antonmedv__fx.86d0d34",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "antonmedv__walk.bf802ef",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "ariga__atlas.6d81150",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "arq5x__bedtools2.dd57059",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "arthursonzogni__json-tui.17a22b6",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "ast-grep__ast-grep.dde0fe0",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "astro__deadnix.d590041",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "bellard__quickjs.d7ae12a",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "bensadeh__tailspin.6278437",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "blacknon__hwatch.edfcb62",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "blake3-team__blake3.15e83a5",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "bootandy__dust.62bf1e1",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "boyter__scc.515f91c",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "brocode__fblog.3b54330",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "burntsushi__ripgrep.3b7fd44",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "burntsushi__xsv.f430466",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "byron__dua-cli.8570c15",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "canop__broot.d6c798e",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "canop__rhit.ae90bcb",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "cheat__cheat.b8098dc",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "chirlu__sox.42b3557",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "chmln__handlr.90e78ba",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "chmln__sd.87d1ba5",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "clog-tool__clog-cli.7066cba",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "cmatsuoka__figlet.202a0a8",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "codesnap-rs__codesnap.f81e4f3",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "cordx56__rustowl.655bc5c",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "crowdagger__crowbook.ea214d7",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "cslarsen__jp2a.61d205f",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "cweill__gotests.2a672c5",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "dalance__amber.69a0f52",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "dandavison__delta.acd758f",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "direnv__direnv.02040c7",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "doxygen__doxygen.966d98e",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "drew-alleman__datasurgeon.d257cee",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "ducaale__xh.4a6e44f",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "duckdb__duckdb.bdb65ec",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "dundee__gdu.ede21d2",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "ecumene__rust-sloth.051c559",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "ekzhang__bore.8e059cd",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "eliukblau__pixterm.1a93fd5",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "elkowar__pipr.fae0b17",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "eradman__entr.8e2e8b4",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "esubaalew__run.0fb9dec",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "eudoxia0__hashcards.48aa136",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "facebook__zstd.1168da0",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "facebookresearch__fasttext.1142dc4",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "filosottile__age.706dfc1",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "foriequal0__git-trim.07c2f50",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "gabotechs__dep-tree.60a95a2",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "git-bahn__git-graph.87b4473",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "go-critic__go-critic.9aea378",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "gromacs__gromacs.665ea4c",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "guumaster__hostctl.d6d9699",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "hairyhenderson__gomplate.05eb3aa",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "halitechallenge__halite.822cfb6",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "hooklift__gowsdl.2a06cec",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "htop-dev__htop.523600b",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "hush-shell__hush.560c33a",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "incu6us__goimports-reviser.81bd549",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "ip7z__7zip.839151e",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "ismaelgv__rnr.fc0733b",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "isona__dirble.e2dea9f",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "ivanceras__svgbob.6d00ad9",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "jarun__nnn.cb2c535",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "jesseduffield__lazygit.1d0db51",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "jhspetersson__fselect.c3559ca",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "johanneskaufmann__html-to-markdown.3006818",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "jonas__tig.8334123",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "jrnxf__thokr.09375ef",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "junegunn__fzf.b56d614",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "kaushiksrini__parqeye.8072121",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "kisielk__errcheck.dacab89",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "konradsz__igrep.aa75630",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "ksxgithub__parallel-disk-usage.96978ed",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "kyoheiu__felix.95df390",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "lfos__calcurse.49180d5",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "lh3__seqtk.94e7070",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "lua__lua.c6b4848",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "luajit__luajit.a553b3d",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "lymphatus__caesium-clt.a529b2e",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "madler__pigz.fe4894f",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "mfridman__tparse.2416b4b",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "mgdm__htmlq.6e31bc8",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "mgechev__revive.201451e",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "mibk__dupl.1bf052b",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "mikefarah__yq.602586d",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "miserlou__loop.209927c",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "mookid__diffr.2152742",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "multiprocessio__dsq.c3ae0ba",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "nachoparker__dutree.44e877d",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "naggie__dstask.ff57396",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "nikolassv__bartib.6b9b5ce",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "noborus__ov.b96c2ba",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "noborus__trdsql.d8c5ff6",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "nukesor__pueue.8b9d6fe",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "nuta__nsh.bdd0702",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "o2sh__onefetch.e5958ce",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "oppiliappan__eva.41ae245",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "orf__gping.26eb5b9",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "parcel-bundler__lightningcss.aa2ed1e",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "peco__peco.4e58dad",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "pemistahl__grex.fa3e8ed",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "pier-cli__pier.5e1bde9",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "pls-rs__pls.4e1ae50",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "psampaz__go-mod-outdated.bb79367",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "quinn-rs__quinn.bb359cc",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "raviqqe__muffet.a882908",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "rbakbashev__elfcat.52f8cc7",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "rcoh__angle-grinder.9c2fc88",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "rhysd__kiro-editor.4157485",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "riquito__tuc.16fb471",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "robertdavidgraham__masscan.b99d433",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "rochacbruno__marmite.7d4bc2d",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "rs__curlie.5dfcbb1",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "rs__jplot.2a54bcc",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "rust-ethereum__ethabi.b1710ad",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "rust-lang__mdbook.37273ba",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "rvben__rumdl.2d75c4d",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "sayanarijit__xplr.1751065",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "sclevine__yj.8016400",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "segmentio__chamber.5f93f5f",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "sharkdp__fd.40d8eb3",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "sharkdp__hexyl.2e26437",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "sharkdp__hyperfine.327d5f4",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "sharkdp__pastel.b60e899",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "shashwatah__jot.a92aad8",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "sibprogrammer__xq.b89f681",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "sigoden__argc.04a08f1",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "simeg__eureka.df3796c",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "sirwart__ripsecrets.34c9e03",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "sitkevij__hex.61ae69b",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "skeema__skeema.6a76243",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "sqlite__sqlite.839433d",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "sstadick__hck.b66c751",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "stacked-git__stgit.430027d",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "stathissideris__ditaa.f2286c4",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "stranger6667__jsonschema.d52e881",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "svenstaro__genact.16f96e3",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "svenstaro__miniserve.8449e8b",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "thezoraiz__ascii-image-converter.d05a757",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "tomarrell__wrapcheck.c058da1",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "tomnomnom__gron.88a6234",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "trasta298__keifu.3331426",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "tree-sitter__tree-sitter.5e23cca",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "typst__typst.88356d0",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "unhappychoice__gittype.34b72d0",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "universal-ctags__ctags.243595e",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "wfxr__code-minimap.0ddeea5",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "wfxr__csview.8ac4de0",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "wgunderwood__tex-fmt.3f1aef6",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "wintermute-cell__ngrrram.8ea13c3",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "xampprocky__tokei.505d648",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "y2z__monolith.8702e66",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "yaa110__nomino.f892499",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "yassinebridi__serpl.c48a9d7",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "yoav-lavi__melody.f4af9b4",
+  "start": 0,
+  "end": 0
+ },
+ {
+  "agent": "nop",
+  "task": "ys-l__flamelens.0b4dc33",
+  "start": 0,
+  "end": 0
+ }
+]
