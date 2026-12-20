@@ -44,6 +44,7 @@ jobs:
           docker system prune -af > /dev/null
           df -h / | tail -1
           nproc; free -g | head -2
+          grep -m1 'model name' /proc/cpuinfo; grep -o -w -E 'avx2|fma|avx512f|bmi2' /proc/cpuinfo | sort | uniq -c
       - uses: astral-sh/setup-uv@v6
       - name: Install Harbor
         run: uv tool install harbor==0.27.0
